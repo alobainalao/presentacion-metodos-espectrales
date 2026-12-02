@@ -1,0 +1,1199 @@
+{
+ "title": {
+  "file": "audio/01-title.mp3",
+  "dur": 40.57,
+  "hash": "c56afa548492",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Buenos días."
+    },
+    {
+     "t": 1.745,
+     "text": "Voy a presentar el proyecto Integración temporal para métodos espectrales en una dimensión."
+    },
+    {
+     "t": 7.883,
+     "text": "La idea es sencilla."
+    },
+    {
+     "t": 9.761,
+     "text": "Primero discretizamos en espacio con un método espectral, y eso convierte la ecuación en derivadas parciales en un sistema de ecuaciones ordinarias."
+    },
+    {
+     "t": 18.871,
+     "text": "Después avanzamos ese sistema en el tiempo con un integrador."
+    },
+    {
+     "t": 22.943,
+     "text": "A esto se le llama método de líneas."
+    }
+   ],
+   [
+    {
+     "t": 25.888,
+     "text": "Comparamos 17 esquemas temporales, 7 discretizaciones espaciales y 5 ecuaciones de evolución, además de un problema estacionario."
+    },
+    {
+     "t": 35.718,
+     "text": "Todo el código pasa 22 de 22 comprobaciones automáticas."
+    }
+   ]
+  ]
+ },
+ "ruta": {
+  "file": "audio/02-ruta.mp3",
+  "dur": 64.68,
+  "hash": "3fa6fd38d968",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "La pregunta central es esta."
+    },
+    {
+     "t": 2.58,
+     "text": "Si discretizamos en espacio con un método espectral y avanzamos en tiempo con un esquema de paso finito, ¿qué parejas conservan la convergencia exponencial a un costo razonable?"
+    }
+   ],
+   [
+    {
+     "t": 14.569,
+     "text": "La fórmula resume el camino."
+    },
+    {
+     "t": 16.992,
+     "text": "Partimos de u sub t igual a una parte lineal más una parte no lineal."
+    },
+    {
+     "t": 22.55,
+     "text": "Al discretizar en espacio obtenemos un sistema de dimensión N, la derivada de s igual a A por s más g."
+    },
+    {
+     "t": 29.792,
+     "text": "Y el integrador temporal nos lleva de un paso al siguiente."
+    },
+    {
+     "t": 33.632,
+     "text": "La matriz A que produce el método espacial es la que el integrador tiene que soportar, así que las dos decisiones no son independientes."
+    }
+   ],
+   [
+    {
+     "t": 42.636,
+     "text": "La exposición tiene tres partes."
+    },
+    {
+     "t": 45.106,
+     "text": "Primero la teoría, que es la más larga."
+    },
+    {
+     "t": 48.516,
+     "text": "La norma y el orden, las ecuaciones, los métodos espaciales y temporales, y la rigidez y la estabilidad."
+    },
+    {
+     "t": 56.199,
+     "text": "Después los experimentos."
+    },
+    {
+     "t": 58.68,
+     "text": "Y al final las conclusiones, qué combinaciones funcionan, cuáles fallan y por qué."
+    }
+   ]
+  ]
+ },
+ "normas": {
+  "file": "audio/03-normas.mp3",
+  "dur": 93.4,
+  "hash": "c7e6a448daa3",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Empiezo por la herramienta con la que medimos todo, la norma."
+    },
+    {
+     "t": 4.299,
+     "text": "Una norma le asigna a cada función un tamaño, y cumple tres reglas."
+    },
+    {
+     "t": 9.439,
+     "text": "Solo el cero tiene tamaño cero, multiplicar por un escalar multiplica el tamaño, y se cumple la desigualdad triangular."
+    }
+   ],
+   [
+    {
+     "t": 18.397,
+     "text": "Decir que un método converge significa que la norma del error tiende a cero, y eso depende de qué norma elijamos."
+    },
+    {
+     "t": 26.405,
+     "text": "En dimensión infinita las normas no son equivalentes."
+    },
+    {
+     "t": 30.128,
+     "text": "Que el error L dos sea pequeño no garantiza que el error máximo lo sea, ni que las derivadas estén controladas."
+    },
+    {
+     "t": 37.196,
+     "text": "Elegir la norma es elegir la pregunta."
+    }
+   ],
+   [
+    {
+     "t": 40.488,
+     "text": "Usamos tres."
+    },
+    {
+     "t": 41.855,
+     "text": "L dos, el error medio, es nuestra métrica principal."
+    },
+    {
+     "t": 46.264,
+     "text": "L infinito mide el peor error puntual."
+    },
+    {
+     "t": 49.906,
+     "text": "Y H uno también controla la derivada."
+    }
+   ],
+   [
+    {
+     "t": 54.093,
+     "text": "La norma hace tres trabajos en este proyecto."
+    },
+    {
+     "t": 57.457,
+     "text": "La desigualdad triangular permite separar el error espacial del temporal."
+    },
+    {
+     "t": 62.562,
+     "text": "La desigualdad inversa dice que derivar un polinomio de grado N puede multiplicar su norma por N al cuadrado, así que la segunda derivada escala como N a la cuarta, y de ahí nace la rigidez."
+    },
+    {
+     "t": 75.202,
+     "text": "Y la estabilidad se define como acotar las potencias del operador de un paso en esa norma."
+    },
+    {
+     "t": 81.364,
+     "text": "Tau, Chebyshev y la advección dan matrices no normales, así que el espectro no basta; por eso el límite de RK4 en el calor también lo comprobamos por simulación."
+    }
+   ]
+  ]
+ },
+ "ordendef": {
+  "file": "audio/04-ordendef.mp3",
+  "dur": 104.04,
+  "hash": "048fcc829e6b",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Con la norma definimos el orden."
+    },
+    {
+     "t": 2.546,
+     "text": "Un método tiene orden p si el error, medido en la norma, se acota por una constante por h a la p, donde h es el paso de tiempo, o uno sobre N en espacio."
+    },
+    {
+     "t": 14.338,
+     "text": "En la práctica medimos el orden observado, que es la pendiente del error contra el paso en escala logarítmica."
+    }
+   ],
+   [
+    {
+     "t": 21.903,
+     "text": "En espacio hay una diferencia importante."
+    },
+    {
+     "t": 25.139,
+     "text": "En diferencias y elementos finitos el orden lo fija el método: el número de puntos de la fórmula o el grado del elemento."
+    },
+    {
+     "t": 33.031,
+     "text": "Por más suave que sea la solución, el error no baja más rápido que h a la p."
+    },
+    {
+     "t": 38.728,
+     "text": "Las que usamos aquí como referencia, diferencias de segundo orden y elementos lineales, dan N a la menos dos."
+    },
+    {
+     "t": 46.353,
+     "text": "Un método espectral, en cambio, converge como N a la menos s si la solución tiene s derivadas, y exponencialmente si es analítica."
+    },
+    {
+     "t": 56.149,
+     "text": "Su orden crece con la suavidad."
+    }
+   ],
+   [
+    {
+     "t": 58.779,
+     "text": "En tiempo, un esquema de orden p comete un error local de orden p más uno en cada paso, y un error global de orden p."
+    },
+    {
+     "t": 67.902,
+     "text": "Consistencia más estabilidad implica convergencia: con N fijo es el teorema de Dahlquist, y si N crece a la vez, el de Lax y Richtmyer, que pide estabilidad uniforme en N."
+    }
+   ],
+   [
+    {
+     "t": 81.074,
+     "text": "Por la desigualdad triangular, el error total se separa en espacial más temporal."
+    },
+    {
+     "t": 87.143,
+     "text": "En nuestros problemas de prueba de Legendre, con solución analítica, N alrededor de 16 ya da un error espacial de diez a la menos once."
+    },
+    {
+     "t": 96.521,
+     "text": "Entonces el error temporal es el que decide, y necesitamos esquemas de orden tres o cuatro, o pasos muy pequeños."
+    }
+   ]
+  ]
+ },
+ "ecs": {
+  "file": "audio/05-ecs.mp3",
+  "dur": 83.85,
+  "hash": "cb4d403349d5",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Estas son las ecuaciones que resolvemos, y cada una pone a prueba algo distinto."
+    }
+   ],
+   [
+    {
+     "t": 6.341,
+     "text": "La ecuación de Poisson, menos u segunda igual a f, es el problema estacionario."
+    },
+    {
+     "t": 12.328,
+     "text": "Sirve para medir la convergencia espectral y el condicionamiento sin que intervenga el tiempo."
+    },
+    {
+     "t": 17.956,
+     "text": "La ecuación del calor es difusión pura."
+    },
+    {
+     "t": 20.832,
+     "text": "Con Legendre su operador escala como N a la cuarta, así que es la prueba más directa de la rigidez."
+    },
+    {
+     "t": 27.795,
+     "text": "La advección es un operador de primer orden, con rigidez de N al cuadrado y eigenvalores cerca del eje imaginario."
+    },
+    {
+     "t": 35.489,
+     "text": "La probamos con una frontera de entrada en Legendre, y periódica en Fourier."
+    }
+   ],
+   [
+    {
+     "t": 40.721,
+     "text": "Burgers viscosa junta la difusión rígida con una no linealidad convectiva, y con viscosidad pequeña forma un frente empinado."
+    },
+    {
+     "t": 50.133,
+     "text": "Allen-Cahn es de reacción-difusión, con una reacción no lineal que forma interfaces."
+    },
+    {
+     "t": 55.889,
+     "text": "KdV es dispersiva."
+    },
+    {
+     "t": 58.033,
+     "text": "La tercera derivada en Fourier da eigenvalores puramente imaginarios, de tamaño N al cubo."
+    }
+   ],
+   [
+    {
+     "t": 65.215,
+     "text": "Y los problemas de Cauchy son ecuaciones ordinarias con solución exacta, que usamos para medir el orden de cada esquema, incluido un problema rígido."
+    },
+    {
+     "t": 75.429,
+     "text": "Varias ecuaciones tienen solución manufacturada, es decir, agregamos un término fuente para conocer la solución exacta."
+    }
+   ]
+  ]
+ },
+ "esp": {
+  "file": "audio/06-esp.mp3",
+  "dur": 71.79,
+  "hash": "a36b8a395870",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "En espacio usamos tres formas de imponer la ecuación, cada una con dos familias de polinomios, Legendre y Chebyshev."
+    }
+   ],
+   [
+    {
+     "t": 9.104,
+     "text": "Galerkin exige que el residuo sea ortogonal a las funciones de prueba."
+    },
+    {
+     "t": 13.872,
+     "text": "Con la base de Shen, que ya cumple las condiciones de frontera, las matrices son banda."
+    },
+    {
+     "t": 19.813,
+     "text": "Tau trabaja con los coeficientes de la expansión, impone el residuo en los primeros modos y usa las últimas filas para la frontera."
+    },
+    {
+     "t": 29.122,
+     "text": "Colocación exige la ecuación en los nodos de Gauss-Lobatto."
+    },
+    {
+     "t": 33.159,
+     "text": "Tau y colocación dan matrices densas."
+    },
+    {
+     "t": 36.244,
+     "text": "Para problemas periódicos usamos Fourier, donde las derivadas son diagonales."
+    }
+   ],
+   [
+    {
+     "t": 42.056,
+     "text": "La columna clave es la rigidez del operador de difusión con N igual a 32, comparada con colocación en Legendre."
+    },
+    {
+     "t": 49.924,
+     "text": "Galerkin y colocación son parecidos."
+    },
+    {
+     "t": 52.789,
+     "text": "Tau es unas cuatro veces más rígido, y Chebyshev tau unas once veces."
+    },
+    {
+     "t": 58.602,
+     "text": "Esto no cambia la precisión, pero sí el paso máximo de un esquema explícito."
+    }
+   ],
+   [
+    {
+     "t": 65.134,
+     "text": "Como referencia, comparamos además con diferencias finitas y elementos finitos de segundo orden."
+    }
+   ]
+  ]
+ },
+ "temp": {
+  "file": "audio/07-temp.mp3",
+  "dur": 85.12,
+  "hash": "4d763574e859",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Para el tiempo comparamos diecisiete esquemas, más la colocación espacio-tiempo, agrupados en familias según cómo tratan la parte lineal rígida L."
+    }
+   ],
+   [
+    {
+     "t": 11.17,
+     "text": "Los explícitos, RK4, SSP-RK3 y los Adams-Bashforth, lo evalúan todo en el paso actual."
+    },
+    {
+     "t": 19.642,
+     "text": "Son baratos, pero su región de estabilidad es acotada, así que el paso queda limitado por el radio espectral."
+    }
+   ],
+   [
+    {
+     "t": 28.241,
+     "text": "Los IMEX multipaso, Crank-Nicolson con Adams-Bashforth y los SBDF de orden dos a cuatro, tratan L de forma implícita y extrapolan la parte no lineal."
+    },
+    {
+     "t": 38.896,
+     "text": "Cuestan un sistema lineal por paso, con una matriz que se factoriza una sola vez."
+    },
+    {
+     "t": 44.361,
+     "text": "Los IMEX de tipo Runge-Kutta hacen lo mismo por etapas."
+    },
+    {
+     "t": 48.514,
+     "text": "Aquí están CN/RK3, los ARS y ARK4(3)6L."
+    }
+   ],
+   [
+    {
+     "t": 55.162,
+     "text": "Los exponenciales, IFRK4 y ETDRK4, integran L de forma exacta con la exponencial de la matriz, y son casi gratuitos cuando L es diagonal, como en Fourier."
+    }
+   ],
+   [
+    {
+     "t": 68.3,
+     "text": "Y los implícitos y de alto orden, Gauss-2, Radau-5, la corrección diferida y el espacio-tiempo, son muy precisos."
+    },
+    {
+     "t": 77.352,
+     "text": "En problemas lineales pequeños resultaron competitivos, pero su sistema acoplado los encarece cuando N crece."
+    }
+   ]
+  ]
+ },
+ "conv": {
+  "file": "audio/08-conv.mp3",
+  "dur": 65.38,
+  "hash": "4944f2eed932",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Veamos de dónde sale la precisión espectral."
+    },
+    {
+     "t": 3.393,
+     "text": "Resolvemos la ecuación de Poisson y graficamos el error contra N en ejes logarítmicos."
+    }
+   ],
+   [
+    {
+     "t": 10.227,
+     "text": "Los métodos espectrales caen casi en vertical y llegan al redondeo, cerca de diez a la menos trece, con N igual a 24."
+    },
+    {
+     "t": 19.117,
+     "text": "Las diferencias finitas de segundo orden y los elementos lineales bajan con pendiente menos dos, y con N igual a 256 todavía están entre uno y medio y tres por diez a la menos cuatro."
+    }
+   ],
+   [
+    {
+     "t": 32.893,
+     "text": "Si cambiamos a regularidad finita, con este botón, ponemos una singularidad interior, y los métodos espectrales se vuelven algebraicos."
+    },
+    {
+     "t": 42.608,
+     "text": "La pendiente medida, entre menos 1.3 y menos 1.7, no es la del método: la limita la cuadratura de la carga, que es singular."
+    },
+    {
+     "t": 53.146,
+     "text": "Con la carga integrada exactamente, Galerkin baja como N a la menos tres, lo que predice la teoría."
+    },
+    {
+     "t": 60.632,
+     "text": "La convergencia espectral es condicional a la suavidad de la solución."
+    }
+   ]
+  ]
+ },
+ "rigidez": {
+  "file": "audio/09-rigidez.mp3",
+  "dur": 76.57,
+  "hash": "250ad0d82bb9",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Esa precisión tiene un precio."
+    },
+    {
+     "t": 2.859,
+     "text": "Al discretizar en espacio obtenemos el sistema la derivada de s igual a A por s más g."
+    },
+    {
+     "t": 8.87,
+     "text": "Este es el método de líneas."
+    }
+   ],
+   [
+    {
+     "t": 11.547,
+     "text": "Un sistema es rígido cuando mezcla escalas de tiempo muy distintas."
+    },
+    {
+     "t": 16.095,
+     "text": "Tiene modos rapidísimos junto a los modos lentos que nos interesan."
+    },
+    {
+     "t": 20.597,
+     "text": "La escala rápida la mide el radio espectral, ro de A, el módulo del eigenvalor más grande."
+    },
+    {
+     "t": 27.339,
+     "text": "Un esquema explícito solo es estable si delta t por ro de A es menor que una constante del esquema."
+    },
+    {
+     "t": 33.617,
+     "text": "Así que si ro de A crece como N a la q, el paso tiene que encogerse como N a la menos q."
+    }
+   ],
+   [
+    {
+     "t": 40.241,
+     "text": "La gráfica muestra ro de A contra N en escala logarítmica, donde la pendiente es el exponente."
+    },
+    {
+     "t": 46.984,
+     "text": "En difusión la pendiente medida es casi cuatro, el N a la cuarta de la desigualdad inversa."
+    },
+    {
+     "t": 53.482,
+     "text": "En advección es casi dos."
+    },
+    {
+     "t": 55.65,
+     "text": "Y con Fourier medimos uno, dos y tres para la primera, la segunda y la tercera derivada."
+    }
+   ],
+   [
+    {
+     "t": 62.519,
+     "text": "La consecuencia es fuerte."
+    },
+    {
+     "t": 64.57,
+     "text": "Con Legendre o Chebyshev y un explícito en difusión, duplicar N obliga a dividir el paso entre dieciséis."
+    },
+    {
+     "t": 71.464,
+     "text": "Por eso la parte rígida hay que tratarla de forma implícita o exacta."
+    }
+   ]
+  ]
+ },
+ "espectros": {
+  "file": "audio/10-espectros.mp3",
+  "dur": 61.33,
+  "hash": "857c5127d949",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Ahora miramos todos los eigenvalores, no solo el más grande."
+    },
+    {
+     "t": 4.647,
+     "text": "Aquí está la difusión con condiciones de Dirichlet y N igual a 32, ordenada por módulo."
+    }
+   ],
+   [
+    {
+     "t": 12.061,
+     "text": "Todos son reales y negativos, como debe ser en difusión."
+    },
+    {
+     "t": 16.528,
+     "text": "Pero solo los primeros, aproximadamente dos N sobre pi, aproximan a los exactos."
+    },
+    {
+     "t": 22.539,
+     "text": "Los demás no convergen, y son justamente esos modos no físicos los que fijan la rigidez."
+    }
+   ],
+   [
+    {
+     "t": 29.465,
+     "text": "Tau usa el mismo espacio que Galerkin, pero impone la ecuación de otra forma, y en difusión eso lo hace unas 3.5 veces más rígido que Galerkin y unas cuatro veces más que colocación."
+    },
+    {
+     "t": 43.197,
+     "text": "En advección pasa lo contrario: tau es unas tres veces menos rígido."
+    },
+    {
+     "t": 48.499,
+     "text": "Aun así, no aparecen eigenvalores con parte real positiva."
+    },
+    {
+     "t": 53.152,
+     "text": "La desventaja de tau es de constante, no de signo."
+    },
+    {
+     "t": 57.119,
+     "text": "Tau no es inestable, es más rígido en difusión."
+    }
+   ]
+  ]
+ },
+ "estab": {
+  "file": "audio/11-estab.mp3",
+  "dur": 97.79,
+  "hash": "cf03e47df32a",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Esta es la herramienta central de la teoría, la región de estabilidad."
+    },
+    {
+     "t": 5.309,
+     "text": "Tomamos la ecuación modelo, y prima igual a lambda por y."
+    },
+    {
+     "t": 9.973,
+     "text": "Un esquema aplicado a esta ecuación multiplica la solución en cada paso por un factor R de z, donde z es delta t por lambda."
+    },
+    {
+     "t": 19.211,
+     "text": "La región de estabilidad es el conjunto de valores de z donde el módulo de R es menor o igual a uno."
+    },
+    {
+     "t": 26.906,
+     "text": "Si es mayor que uno, el error crece en cada paso y la solución explota."
+    }
+   ],
+   [
+    {
+     "t": 33.135,
+     "text": "Para un sistema, la regla es simple."
+    },
+    {
+     "t": 36.72,
+     "text": "El esquema es estable si todos los puntos delta t por lambda, con lambda cada eigenvalor de la matriz, caen dentro de la región."
+    }
+   ],
+   [
+    {
+     "t": 45.678,
+     "text": "En el explorador, la zona sombreada es la región del esquema elegido, y los puntos son los eigenvalores multiplicados por delta t."
+    },
+    {
+     "t": 54.44,
+     "text": "Al aumentar delta t, los puntos se alejan del origen."
+    },
+    {
+     "t": 58.431,
+     "text": "El paso máximo es el valor en que el primer punto toca la frontera."
+    }
+   ],
+   [
+    {
+     "t": 63.976,
+     "text": "Fíjense en RK4."
+    },
+    {
+     "t": 66.55,
+     "text": "Su región es acotada."
+    },
+    {
+     "t": 68.486,
+     "text": "Sobre el eje real llega hasta menos 2.785, y sobre el eje imaginario hasta 2.83."
+    },
+    {
+     "t": 76.366,
+     "text": "Por eso, si ro de A crece como N a la cuarta, su paso tiene que encogerse igual."
+    }
+   ],
+   [
+    {
+     "t": 82.515,
+     "text": "Se puede ver en vivo con tau y RK4 en difusión."
+    },
+    {
+     "t": 86.784,
+     "text": "Al subir delta t, tau sale de la región antes que colocación."
+    }
+   ],
+   [
+    {
+     "t": 91.609,
+     "text": "Todo lo que sigue se reduce a una pregunta."
+    },
+    {
+     "t": 94.509,
+     "text": "¿Caen los delta t por lambda dentro de la región?"
+    }
+   ]
+  ]
+ },
+ "familias": {
+  "file": "audio/12-familias.mp3",
+  "dur": 62.69,
+  "hash": "e1d99514d43a",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "¿Por qué los IMEX y los exponenciales permiten pasos grandes?"
+    },
+    {
+     "t": 4.554,
+     "text": "Basta mirar el prototipo de primer orden de cada familia aplicado a la ecuación modelo."
+    }
+   ],
+   [
+    {
+     "t": 10.621,
+     "text": "El explícito multiplica la solución por uno más z, y su región es acotada, así que el paso queda limitado por ro de L."
+    },
+    {
+     "t": 20.15,
+     "text": "El IMEX multiplica por uno sobre uno menos z, cuyo módulo es menor o igual a uno en todo el semiplano izquierdo, y la difusión deja de limitar el paso."
+    },
+    {
+     "t": 31.583,
+     "text": "En los de orden más alto, como BDF3 y BDF4, la región es un sector amplio pero no todo el semiplano, y eso lo veremos fallar en KdV."
+    },
+    {
+     "t": 42.609,
+     "text": "El exponencial multiplica por e a la z, que es la solución exacta, así que L no impone ningún límite."
+    },
+    {
+     "t": 50.756,
+     "text": "Su costo es precalcular la exponencial y las funciones fi, casi gratis si L es diagonal."
+    }
+   ],
+   [
+    {
+     "t": 57.636,
+     "text": "Con esto termina la teoría."
+    },
+    {
+     "t": 59.874,
+     "text": "Veamos cómo la pusimos a prueba."
+    }
+   ]
+  ]
+ },
+ "exp": {
+  "file": "audio/13-exp.mp3",
+  "dur": 52.25,
+  "hash": "3ca0a7289f91",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Con estas ecuaciones, métodos y esquemas hicimos experimentos dirigidos."
+    },
+    {
+     "t": 5.425,
+     "text": "No es un factorial completo: cada experimento combina lo necesario para responder una pregunta."
+    },
+    {
+     "t": 11.865,
+     "text": "Medimos el orden observado."
+    },
+    {
+     "t": 13.998,
+     "text": "El paso máximo estable, calculado con los eigenvalores y, para RK4, comprobado por simulación."
+    },
+    {
+     "t": 21.681,
+     "text": "El tiempo de cómputo hasta alcanzar una tolerancia."
+    },
+    {
+     "t": 25.103,
+     "text": "Y si la corrida es estable o explota."
+    }
+   ],
+   [
+    {
+     "t": 28.268,
+     "text": "Todo es reproducible."
+    },
+    {
+     "t": 30.459,
+     "text": "Hay 22 comprobaciones automáticas, y todas pasan."
+    },
+    {
+     "t": 34.717,
+     "text": "Por ejemplo, el límite de estabilidad de RK4 en el calor coincide con la simulación."
+    },
+    {
+     "t": 40.832,
+     "text": "Con 0.95 veces el paso crítico la solución decae, y con 1.05 explota."
+    }
+   ],
+   [
+    {
+     "t": 48.792,
+     "text": "Veamos los resultados más importantes."
+    }
+   ]
+  ]
+ },
+ "dtmax": {
+  "file": "audio/14-dtmax.mp3",
+  "dur": 77.78,
+  "hash": "944ed959d597",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "El primer resultado confirma la rigidez."
+    },
+    {
+     "t": 3.37,
+     "text": "La gráfica muestra el paso máximo de RK4 contra N."
+    },
+    {
+     "t": 7.593,
+     "text": "Las pendientes medidas son menos 3.92 en difusión y menos 1.93 en advección."
+    },
+    {
+     "t": 14.532,
+     "text": "Es justo el N a la menos cuatro y el N a la menos dos que predijo el radio espectral."
+    },
+    {
+     "t": 21.205,
+     "text": "Con N igual a 64 en difusión, RK4 necesita pasos de unos seis por diez a la menos seis, algo inviable para tiempos largos."
+    }
+   ],
+   [
+    {
+     "t": 31.452,
+     "text": "Las barras muestran qué pasa al cambiar de familia, en Burgers con viscosidad 0.1 y N igual a 32."
+    },
+    {
+     "t": 40.075,
+     "text": "Cada barra dice cuántas veces mayor que el de RK4 es el paso estable."
+    },
+    {
+     "t": 45.668,
+     "text": "Los IMEX de orden dos dan de 63 a casi 400 veces, y ETDRK4 al menos 794, porque llegó al tope de la búsqueda."
+    },
+    {
+     "t": 55.29,
+     "text": "SBDF3 da 68 veces y SBDF4 22."
+    },
+    {
+     "t": 60.337,
+     "text": "Y el cociente crece con N."
+    }
+   ],
+   [
+    {
+     "t": 62.805,
+     "text": "Esto es lo que predijo la teoría de las familias."
+    },
+    {
+     "t": 66.273,
+     "text": "Los IMEX y los exponenciales eliminan la restricción de la parte lineal rígida."
+    },
+    {
+     "t": 71.622,
+     "text": "El paso ya no lo fija la difusión, sino la convección o la precisión que pedimos."
+    }
+   ]
+  ]
+ },
+ "a1": {
+  "file": "audio/15-a1.mp3",
+  "dur": 86.29,
+  "hash": "b70cb3186661",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Ahora las combinaciones."
+    },
+    {
+     "t": 2.162,
+     "text": "Empiezo por una mala, tau con RK4."
+    },
+    {
+     "t": 5.898,
+     "text": "Es la ecuación del calor con un pulso gaussiano y N igual a 32."
+    },
+    {
+     "t": 11.375,
+     "text": "La curva gris es la referencia, y cada panel se marca en rojo si la corrida explota."
+    }
+   ],
+   [
+    {
+     "t": 18.15,
+     "text": "La clave es comparar colocación y tau con el mismo esquema, RK4, y el mismo paso, cinco por diez a la menos cinco."
+    },
+    {
+     "t": 27.272,
+     "text": "Para colocación ese paso es la mitad del máximo permitido."
+    },
+    {
+     "t": 31.809,
+     "text": "Para tau es el doble, porque en difusión tau es unas cuatro veces más rígido."
+    },
+    {
+     "t": 37.611,
+     "text": "El resultado es el que predice la región de estabilidad."
+    },
+    {
+     "t": 41.334,
+     "text": "Colocación es estable, con un error de diez a la menos catorce."
+    },
+    {
+     "t": 45.952,
+     "text": "Tau explota en once pasos."
+    }
+   ],
+   [
+    {
+     "t": 49.012,
+     "text": "Misma ecuación, mismo número de modos, mismo integrador."
+    },
+    {
+     "t": 53.235,
+     "text": "Solo cambia la discretización espacial, y con ella los eigenvalores."
+    }
+   ],
+   [
+    {
+     "t": 58.594,
+     "text": "Los otros paneles muestran la salida."
+    },
+    {
+     "t": 61.25,
+     "text": "Con un paso cuatro veces mayor, RK4 explota incluso con colocación."
+    },
+    {
+     "t": 67.063,
+     "text": "En cambio SBDF2 y ETDRK4 aguantan ese paso sin problema."
+    }
+   ],
+   [
+    {
+     "t": 73.456,
+     "text": "Ojo, esto no significa que tau sea un mal método."
+    },
+    {
+     "t": 78.34,
+     "text": "Con un integrador implícito o exponencial, su rigidez extra deja de importar."
+    },
+    {
+     "t": 83.446,
+     "text": "El problema es la pareja."
+    }
+   ]
+  ]
+ },
+ "a3": {
+  "file": "audio/16-a3.mp3",
+  "dur": 86.43,
+  "hash": "f8ed45c5183b",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "El segundo ejemplo muestra que también importa la forma de la región."
+    },
+    {
+     "t": 5.077,
+     "text": "Es KdV con Fourier y N igual a 128, con dos solitones de distinta altura que se cruzan."
+    },
+    {
+     "t": 12.283,
+     "text": "La tercera derivada produce eigenvalores puramente imaginarios, de módulo cercano a mil."
+    }
+   ],
+   [
+    {
+     "t": 18.954,
+     "text": "Con delta t igual a diez a la menos dos explotan tres esquemas."
+    },
+    {
+     "t": 23.351,
+     "text": "RK4, porque su región solo cubre el eje imaginario hasta 2.83, y aquí delta t por lambda llega a diez."
+    },
+    {
+     "t": 32.067,
+     "text": "SBDF4, porque BDF4 es inestable en el tramo del eje imaginario cercano al origen, donde caen los modos de número de onda bajo, que crecen un poco en cada paso hasta explotar."
+    },
+    {
+     "t": 45.265,
+     "text": "Y AB3, porque su región solo cubre el eje imaginario hasta 0.72."
+    },
+    {
+     "t": 51.403,
+     "text": "SBDF3 tampoco funcionó con ningún paso probado."
+    },
+    {
+     "t": 55.661,
+     "text": "RK4 sí funciona con un paso cinco veces menor."
+    }
+   ],
+   [
+    {
+     "t": 60.184,
+     "text": "En cambio IFRK4 y ETDRK4 siguen el cruce con el mismo paso, porque integran la parte lineal de forma exacta."
+    },
+    {
+     "t": 70.816,
+     "text": "También lo siguen ARS(4,4,3) y ARK4(3)6L, cuya parte implícita contiene todo el eje imaginario."
+    }
+   ],
+   [
+    {
+     "t": 80.355,
+     "text": "El mensaje es que en problemas dispersivos la región tiene que contener el eje imaginario."
+    }
+   ]
+  ]
+ },
+ "parejas": {
+  "file": "audio/17-parejas.mp3",
+  "dur": 83.89,
+  "hash": "244fb90aeb6b",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Cada veredicto responde a la misma pregunta."
+    },
+    {
+     "t": 3.358,
+     "text": "¿Caen todos los delta t por lambda dentro de la región de estabilidad?"
+    }
+   ],
+   [
+    {
+     "t": 8.009,
+     "text": "Funcionan dos combinaciones."
+    },
+    {
+     "t": 10.247,
+     "text": "Fourier con ETDRK4 o IFRK4: la parte lineal es diagonal, se integra de forma exacta y las funciones fi cuestan casi nada."
+    },
+    {
+     "t": 21.331,
+     "text": "Y colocación o Galerkin con un IMEX de orden tres o cuatro, como SBDF3, SBDF4, ARS(4,4,3) o ARK4(3)6L, en problemas difusivos sin dispersión: la difusión va implícita y el paso ya no depende de N."
+    },
+    {
+     "t": 39.231,
+     "text": "RK4 queda como condicional, cuando la rigidez es moderada."
+    }
+   ],
+   [
+    {
+     "t": 44.567,
+     "text": "Fallan tau con RK4 en difusión, porque ahí tau es cuatro veces más rígido."
+    },
+    {
+     "t": 50.403,
+     "text": "Los explícitos con difusión y N grande, porque el paso cae como N a la menos cuatro."
+    },
+    {
+     "t": 56.612,
+     "text": "SBDF3, SBDF4 y AB3 en KdV, porque sus regiones dejan fuera parte del eje imaginario."
+    },
+    {
+     "t": 66.082,
+     "text": "Y AB2 en advección, porque no contiene ese eje."
+    }
+   ],
+   [
+    {
+     "t": 70.06,
+     "text": "La regla general es una sola."
+    },
+    {
+     "t": 72.646,
+     "text": "La parte lineal rígida va implícita o exacta, y la no lineal explícita."
+    },
+    {
+     "t": 78.076,
+     "text": "La base, Legendre o Chebyshev, solo cambia la constante del paso."
+    }
+   ]
+  ]
+ },
+ "concl": {
+  "file": "audio/18-concl.mp3",
+  "dur": 82.75,
+  "hash": "bf90c9a0cddb",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Cierro con las conclusiones."
+    }
+   ],
+   [
+    {
+     "t": 2.788,
+     "text": "Primera, el error temporal decide."
+    },
+    {
+     "t": 5.757,
+     "text": "En nuestros problemas de Legendre, con N alrededor de 16 el error espacial ya es diez a la menos once, así que el integrador necesita orden tres o cuatro."
+    },
+    {
+     "t": 16.11,
+     "text": "Segunda, la rigidez es el precio de la precisión espectral: con Legendre o Chebyshev, el radio espectral crece como N a la cuarta en difusión."
+    },
+    {
+     "t": 25.464,
+     "text": "Tercera, la estabilidad se lee en el plano complejo, y por eso la parte rígida va implícita o exacta."
+    },
+    {
+     "t": 33.252,
+     "text": "Cuarta y quinta, las parejas que acabamos de ver."
+    },
+    {
+     "t": 37.068,
+     "text": "Sexta, Legendre o Chebyshev solo mueven constantes."
+    }
+   ],
+   [
+    {
+     "t": 41.568,
+     "text": "Séptima, Gauss-2, Radau-5 y la colocación espacio-tiempo dan muy alta precisión, el espacio-tiempo incluso en problemas no lineales, pero su sistema acoplado los limita a problemas pequeños."
+    }
+   ],
+   [
+    {
+     "t": 56.761,
+     "text": "Entonces, ¿cuál es la mejor combinación?"
+    },
+    {
+     "t": 60.009,
+     "text": "No hay una única."
+    },
+    {
+     "t": 62.026,
+     "text": "En problemas periódicos, Fourier con ETDRK4 o IFRK4."
+    },
+    {
+     "t": 68.118,
+     "text": "En problemas no periódicos y difusivos, colocación o Galerkin con un IMEX de orden tres o cuatro."
+    },
+    {
+     "t": 74.79,
+     "text": "Y hay que evitar tau con RK4 en difusión, y SBDF3 o SBDF4 en problemas dispersivos."
+    }
+   ]
+  ]
+ },
+ "refs": {
+  "file": "audio/19-refs.mp3",
+  "dur": 23.93,
+  "hash": "d8f9bce42bfb",
+  "paras": [
+   [
+    {
+     "t": 0.25,
+     "text": "Estas son las fuentes principales."
+    },
+    {
+     "t": 2.801,
+     "text": "Para métodos espectrales, Canuto y colaboradores, Boyd, Trefethen y Shen."
+    },
+    {
+     "t": 8.522,
+     "text": "Para los esquemas IMEX, Ascher, Ruuth y colaboradores, y Kennedy y Carpenter."
+    },
+    {
+     "t": 14.451,
+     "text": "Y para los exponenciales, Cox y Matthews, y Kassam y Trefethen."
+    }
+   ],
+   [
+    {
+     "t": 19.659,
+     "text": "Muchas gracias."
+    },
+    {
+     "t": 21.212,
+     "text": "Con gusto respondo sus preguntas."
+    }
+   ]
+  ]
+ }
+}
